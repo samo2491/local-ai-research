@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "run_id": "20261129T195134Z-desktop-86022cad",
+  "timestamp_utc": "2026-11-29T19:51:34.400576+00:00",
+  "host": "desktop",
+  "engine": "llama.cpp",
+  "model": "Qwen3.5-9B-Q4_K_M",
+  "build": "b1c902f02",
+  "gpu_layers": 99,
+  "threads": 8,
+  "repetitions": 3,
+  "tests": [
+    {
+      "kind": "pp",
+      "tokens": 128,
+      "mean_tps": 2138.734,
+      "stddev_tps": 46.591
+    },
+    {
+      "kind": "tg",
+      "tokens": 128,
+      "mean_tps": 45.443,
+      "stddev_tps": 0.002
+    }
+  ]
+}
