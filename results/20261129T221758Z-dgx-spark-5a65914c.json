@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "run_id": "20261129T221758Z-dgx-spark-5a65914c",
+  "timestamp_utc": "2026-11-29T22:17:58.556509+00:00",
+  "host": "dgx-spark",
+  "engine": "llama.cpp",
+  "model": "Qwen3.5-9B-Q4_K_M",
+  "build": "bed0a8566",
+  "gpu_layers": 99,
+  "threads": 8,
+  "repetitions": 3,
+  "tests": [
+    {
+      "kind": "pp",
+      "tokens": 128,
+      "mean_tps": 2173.011,
+      "stddev_tps": 134.315
+    },
+    {
+      "kind": "tg",
+      "tokens": 128,
+      "mean_tps": 41.732,
+      "stddev_tps": 0.044
+    }
+  ]
+}
